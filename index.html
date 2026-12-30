@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>What runs on gem4x86</title>
+<style>
+:root{--bg:#fff;--fg:#16181d;--dim:#5b6270;--line:#d9dde5;--head:#eef1f6;--good:#0a6b2f;--mid:#7a5200;--bad:#a3201b;--link:#0b57b7}
+@media(prefers-color-scheme:dark){:root{--bg:#14161a;--fg:#e8eaee;--dim:#a2a9b6;--line:#333842;--head:#1f232a;--good:#6fd18e;--mid:#e6b65a;--bad:#ff8f86;--link:#8ab8ff}}
+body{margin:0 auto;max-width:76rem;padding:1.5rem 1rem 4rem;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+h1{font-size:1.6rem;margin:0 0 .3rem}p{max-width:46rem;margin:.3rem 0 1rem}a{color:var(--link)}
+form{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}label{font-size:.85rem;color:var(--dim)}input,select{display:block;font:inherit;padding:.35rem .5rem;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--fg)}input{min-width:15rem}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.93rem}th,td{text-align:left;vertical-align:top;padding:.45rem .6rem;border-bottom:1px solid var(--line)}th{background:var(--head);white-space:nowrap}
+.d{color:var(--dim);font-size:.85rem}.good{color:var(--good);font-weight:600}.ok{color:var(--good)}.mid{color:var(--mid)}.bad{color:var(--bad)}td:nth-child(n+2):nth-child(-n+5){white-space:nowrap}
+</style></head><body>
+<h1>What runs on gem4x86</h1>
+<p>Games somebody has tried on <a href="https://github.com/slaapliedje/gem4x86">gem4x86</a>. <b>Minimal</b> means started and watched for a minute, mostly by a script; <b>played</b> means a person played it. A result from an <b>emulator</b> can differ from a <b>real</b> PC.</p>
+<form onsubmit="return false"><label>Search<input id="q" type="search" placeholder="game or hardware"></label><label>Made for<select id="system"></select></label><label>Tested<select id="tested"></select></label><label>Machine<select id="machine"></select></label><label>Result<select id="result"></select></label></form>
+<p id="n" class="d" role="status">Loading ...</p>
+<div class="wrap"><table><thead><tr><th>Game</th><th>For</th><th>Result</th><th>Tested</th><th>Machine</th><th>Hardware</th><th>Version</th></tr></thead><tbody id="t"></tbody></table></div>
+<script>
+const $=i=>document.getElementById(i),F=['system','tested','machine','result'],cls={plays:'good',starts:'ok','text only':'mid'};let R=[];
+const el=(t,s,c)=>{const e=document.createElement(t);e.textContent=s;if(c)e.className=c;return e};
+function show(){const q=$('q').value.toLowerCase().split(/\s+/),b=$('t');b.textContent='';const L=R.filter(r=>F.every(f=>!$(f).value||r[f]==$(f).value)&&q.every(w=>(r.game+' '+r.hardware+' '+r.edition+' '+r.note).toLowerCase().includes(w)));
+for(const r of L){const tr=document.createElement('tr'),g=el('td',r.game);g.append(el('div',[r.year,r.edition].filter(Boolean).join(', '),'d'));if(r.note)g.append(el('div',r.note,'d'));const v=el('td',r.version);v.append(el('div',r.date,'d'));
+tr.append(g,el('td',r.system),el('td',r.result,cls[r.result]||'bad'),el('td',r.tested),el('td',r.machine),el('td',r.hardware),v);b.append(tr)}
+$('n').textContent=L.length+' of '+R.length+' reports, '+new Set(L.map(r=>r.game)).size+' games'}
+fetch('reports.tsv').then(r=>r.ok?r.text():Promise.reject(r.status)).then(t=>{const l=t.trimEnd().split('\n').map(x=>x.split('\t')),h=l.shift();R=l.map(v=>Object.fromEntries(h.map((k,i)=>[k,v[i]||''])));
+for(const f of F){$(f).append(new Option('all',''));for(const v of[...new Set(R.map(r=>r[f]))].sort())$(f).append(new Option(v,v));$(f).onchange=show}$('q').oninput=show;show()}).catch(e=>$('n').textContent='The list could not be loaded ('+e+').');
+</script></body></html>

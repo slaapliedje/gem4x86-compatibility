@@ -1,0 +1,39 @@
+name: I tried a game or program
+description: It works, it doesn't, or something in between
+title: "[game] on [PC]"
+body:
+  - type: input
+    id: game
+    attributes: { label: Game or program, placeholder: "Wing Commander" }
+    validations: { required: true }
+  - type: input
+    id: edition
+    attributes: { label: Edition, description: "Where it is from, and its version", placeholder: "GOG; or: original CD, version 1.3" }
+    validations: { required: true }
+  - type: dropdown
+    id: system
+    attributes: { label: Made for, options: [DOS, Windows, Atari ST, GEM] }
+    validations: { required: true }
+  - type: dropdown
+    id: machine
+    attributes: { label: "Real PC or emulator?", options: [Real PC, "Emulator (86Box, QEMU, ...)"] }
+    validations: { required: true }
+  - type: textarea
+    id: hardware
+    attributes: { label: Hardware, description: "Processor, memory, graphics card, sound card; for an emulator its name, version and the PC it was set to. C:\\HWINFO.TXT has most of it (boot word report); it can also contain your network card's address, so please look through it before you post it.", placeholder: "Pentium 133, 32 MB, S3 Trio64, Sound Blaster 16" }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Version of gem4x86, placeholder: "0.3.1" }
+    validations: { required: true }
+  - type: dropdown
+    id: tested
+    attributes: { label: "How far did you test it?", options: ["Minimal: started it and looked", "Played it for a while", "Played it to the end"] }
+    validations: { required: true }
+  - type: dropdown
+    id: result
+    attributes: { label: Result, options: [Plays, Starts, Text only, Black screen, Ends by itself, Crashes] }
+    validations: { required: true }
+  - type: textarea
+    id: note
+    attributes: { label: "What happened?", description: "Sound, speed, controls, messages on the screen. Please attach no games." }
