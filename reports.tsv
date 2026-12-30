@@ -115,7 +115,7 @@ Unreal Tournament	1999	Windows	CD, version 400	played	plays	real	AMD K6-III 550 
 Veil of Darkness		DOS	GOG	minimal	starts	emulated	QEMU with KVM, 128 MB	0.4 (in development)	2026-12-29	
 Wargame Construction Set		DOS	GOG	minimal	text only	emulated	QEMU with KVM, 128 MB	0.4 (in development)	2026-12-29	
 Wing Commander - Legacy Edition		DOS	GOG	minimal	text only	emulated	QEMU with KVM, 128 MB	0.4 (in development)	2026-12-29	
-Wing Commander - Legacy Edition		DOS	GOG	minimal	starts	real	AMD K6-III 550 MHz, Voodoo3, Crystal CS4237B, 384 MB	0.4 (in development)	2026-12-30	loads in 3 s; its simulator was played with an earlier, much slower version
+Wing Commander - Legacy Edition		DOS	GOG	played	plays	real	AMD K6-III 550 MHz, Voodoo3, Crystal CS4237B, 384 MB	0.4 (in development)	2026-12-30	with a SideWinder Force Feedback Pro on the game port; the speed is right
 Wing Commander II - Legacy Edition		DOS	GOG	minimal	starts	emulated	QEMU with KVM, 128 MB	0.4 (in development)	2026-12-29	
 Wing Commander: Academy		DOS	GOG	minimal	text only	emulated	QEMU with KVM, 128 MB	0.4 (in development)	2026-12-29	
 Wing Commander: Armada		DOS	GOG	minimal	text only	emulated	QEMU with KVM, 128 MB	0.4 (in development)	2026-12-29	
