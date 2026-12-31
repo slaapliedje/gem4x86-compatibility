@@ -98,6 +98,7 @@ The Even More Incredible Machine		DOS	GOG	minimal	ends	emulated	QEMU with KVM, 1
 The Summoning		DOS	GOG	minimal	starts	emulated	QEMU with KVM, 128 MB	0.4.1	2026-12-31	
 The Ultimate Doom		DOS	GOG	minimal	starts	emulated	QEMU with KVM, 128 MB	0.4.1	2026-12-31	network game against DOSBox (IPX): both in the level
 The Ultimate Doom		DOS	GOG	played	plays	real	AMD K6-III 550 MHz, Voodoo3, Crystal CS4237B, 384 MB	0.4	2026-12-30	deathmatch over the internet: the K6 hosts, an emulated PC joins by another provider
+Total Annihilation: Commander Pack	1997	Windows	GOG	played	plays	real	AMD K6-III 550 MHz, Voodoo3, Crystal CS4237B, 384 MB	0.4.2	2026-12-31	a skirmish at 640x480, with music; the campaign and saving not tried
 Treasures of the Savage Frontier		DOS	GOG	minimal	starts	emulated	QEMU with KVM, 128 MB	0.4.1	2026-12-31	
 Tyrian 2000		DOS	GOG	minimal	text only	emulated	QEMU with KVM, 128 MB	0.4.1	2026-12-31	
 Ultima 7 - Serpent Isle + The Silver Seed		DOS	GOG	minimal	starts	emulated	QEMU with KVM, 128 MB	0.4.1	2026-12-31	as far as into the game
