@@ -65,6 +65,7 @@ Pools of Darkness		DOS	GOG	minimal	starts	emulated	QEMU with KVM, 128 MB	0.4	202
 Populous		DOS	GOG	minimal	black screen	emulated	QEMU with KVM, 128 MB	0.4	2026-12-29	
 Populous 2: Trials of the Olympian Gods		DOS	GOG	minimal	text only	emulated	QEMU with KVM, 128 MB	0.4	2026-12-29	
 Prophecy of the Shadow		DOS	GOG	minimal	starts	emulated	QEMU with KVM, 128 MB	0.4	2026-12-29	
+Quake	1996	Windows	GOG, GLQuake	played	plays	real	AMD K6-III 550 MHz, Voodoo3, Crystal CS4237B, 384 MB	in development	2026-12-31	works great; 3dfx graphics and sound, 56 pictures a second at 640x480
 Quest for Glory (includes VGA Remake)		DOS	GOG	minimal	starts	emulated	QEMU with KVM, 128 MB	0.4	2026-12-29	
 Quest for Glory 2		DOS	GOG	minimal	ends	emulated	QEMU with KVM, 128 MB	0.4	2026-12-29	
 Quest for Glory 3		DOS	GOG	minimal	starts	emulated	QEMU with KVM, 128 MB	0.4	2026-12-29	
